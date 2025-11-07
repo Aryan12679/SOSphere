@@ -1,0 +1,113 @@
+:root {
+  --bg: #07101a;
+  --card: #071922;
+  --accent: #00d4ff;
+  --muted: rgba(255, 255, 255, 0.6);
+}
+
+/* ====== Base Styles ====== */
+body.bg-hero {
+  background: linear-gradient(180deg, #041018 0%, #07101a 40%, #071922 100%);
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  color: #ffffff;
+}
+
+/* ====== Navigation Bar ====== */
+.nav-pro {
+  background: rgba(2, 8, 14, 0.6);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.brand-3 {
+  color: var(--accent);
+}
+
+/* ====== Cards ====== */
+.card-pro {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.02),
+    rgba(255, 255, 255, 0.01)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+}
+
+/* ====== Icons ====== */
+.icon-giant {
+  font-size: 2.4rem;
+  color: var(--accent);
+}
+
+/* ====== Mini Map ====== */
+.mini-map {
+  height: 220px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #031016;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+/* ====== Assistant Output ====== */
+.assist-output {
+  min-height: 44px;
+  padding: 8px;
+  border-radius: 8px;
+  background: #071922;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  color: var(--muted);
+}
+
+/* ====== Mesh Log Panel ====== */
+.mesh-log {
+  background: #05121a;
+  color: #cfe;
+  padding: 10px;
+  border-radius: 8px;
+  max-height: 240px;
+  overflow: auto;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+/* ====== Notify Panel ====== */
+.notify-panel {
+  min-height: 60px;
+  background: #071922;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  border-radius: 8px;
+  color: var(--muted);
+}
+
+/* ====== Buttons & Labels ====== */
+button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.06);
+}
+
+label.small {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.btn-outline-info {
+  border-color: rgba(0, 212, 255, 0.14);
+  color: var(--accent);
+}
+
+.btn-outline-info:hover {
+  background: rgba(0, 212, 255, 0.1);
+
+}
+
+/* Force text-muted to appear white on dark background */
+.text-muted {
+  color: #ffffff !important;
+}
+

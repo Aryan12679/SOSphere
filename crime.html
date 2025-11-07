@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SOSphere 3.0 — Women Safety / Crime</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/style.css" rel="stylesheet">
+</head>
+<body class="bg-hero text-light">
+  <nav class="navbar navbar-dark nav-pro">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">← SOSphere 3.0</a>
+      <span class="navbar-text small">Women Safety / Crime</span>
+    </div>
+  </nav>
+  <main class="container py-4">
+    <div class="row g-4">
+      <div class="col-12 col-lg-7">
+        <div class="card card-pro p-3">
+          <div class="d-flex align-items-center justify-content-between">
+            <div><h4 class="mb-0">Women Safety / Crime</h4><div class="small text-muted">Auto-notify nearest departments & verified responders</div></div>
+            <div><button id="crime-sos" class="btn btn-lg btn-danger">Send SOS</button></div>
+          </div>
+
+          <div class="mt-3">
+            <label class="form-label small">Details / Notes</label>
+            <textarea id="crime-notes" class="form-control" rows="3" placeholder="Describe situation..."></textarea>
+          </div>
+
+          <div class="mt-3 d-flex gap-2">
+            <button id="crime-send" class="btn btn-outline-light">Create & Send</button>
+            <button id="crime-cancel" class="btn btn-outline-secondary">Cancel</button>
+            <button id="crime-track" class="btn btn-outline-info">Start Tracking</button>
+          </div>
+
+          <div class="mt-3">
+            <label class="form-label small">AI Verification</label>
+            <div id="crime-verif" class="mesh-log">No verification yet.</div>
+          </div>
+
+          <div class="mt-3">
+            <label class="form-label small">Local QR</label>
+            <div id="crime-qr" class="mesh-log">—</div>
+          </div>
+        </div>
+
+        <div class="card card-pro p-3 mt-3">
+          <h6>Suggested Immediate Actions</h6>
+          <div id="crime-advice" class="small text-muted">Assistant will show steps here.</div>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-5">
+        <div class="card card-pro p-3 mb-3">
+          <h6>Map & Coordinates</h6>
+          <div id="crime-loc" class="mesh-log">Fetching location…</div>
+          <div id="crime-map" class="mini-map mt-2">Map will load here.</div>
+        </div>
+
+        <div class="card card-pro p-3 mb-3">
+          <h6>Notify Panel</h6>
+          <div id="crime-notify" class="mesh-log">No notifications yet.</div>
+        </div>
+
+        <div class="card card-pro p-3">
+          <h6>Mesh Beacon</h6>
+          <button id="crime-beacon" class="btn btn-outline-info">Broadcast Beacon</button>
+          <pre id="crime-mesh" class="mesh-log mt-2">Ready.</pre>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

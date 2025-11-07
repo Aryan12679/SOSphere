@@ -1,0 +1,9 @@
+{
+  "name": "SOsphere \u2014  Connecting cries for help to heroes worldwide",
+  "short_name": "SOSphere",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#07101a",
+  "theme_color": "#00d4ff",
+  "icons": []
+}
